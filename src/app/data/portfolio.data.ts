@@ -126,6 +126,32 @@ export const PROJECTS_DATA: Record<Language, ProjectEntry[]> = {
       ],
       repoUrl: 'https://github.com/Zauk99/iOS15_iPod',
       demoUrl: ''
+    },
+    {
+      id: '#004',
+      name: 'Kova (Reproductor de Música PWA Offline-First)',
+      categoryType: 'NEXT.JS / TYPESCRIPT / ZUSTAND / INDEXEDDB',
+      problem:
+        'Ofrecer una experiencia de reproducción de música local fluida, instalable en cualquier dispositivo móvil o de escritorio y 100% operativa sin conexión, superando las restricciones de memoria y audio en segundo plano de navegadores modernos como WebKit / iOS Safari.',
+      solution:
+        'Desarrollo de una Progressive Web App (PWA) multiplataforma con Next.js (App Router), TypeScript y Tailwind CSS. Implementación de un Singleton HTMLAudioElement fuera de React con revocación estricta de ObjectURLs, persistencia de pistas y carátulas en IndexedDB sin blobs en Zustand, motor de doble cola, MediaSession API, gestos táctiles nativos a 60 FPS y respaldo portátil en JSON.',
+      stack: [
+        'Next.js',
+        'TypeScript',
+        'Tailwind CSS',
+        'Zustand',
+        'IndexedDB',
+        'Service Worker',
+        'MediaSession API'
+      ],
+      resultText:
+        'PWA multiplataforma 100% offline con controles en pantalla bloqueada, gestos a 60 FPS y backup JSON desplegada en Vercel.',
+      stats: [
+        { label: 'AUTONOMÍA OFFLINE Y PERSISTENCIA', value: '100% Local (IndexedDB + SW)', percentage: 100 },
+        { label: 'RENDIMIENTO Y UX MÓVIL', value: 'Gestos 60 FPS + MediaSession API', percentage: 96 }
+      ],
+      repoUrl: 'https://github.com/Zauk99/kova-player',
+      demoUrl: 'https://kovaplayer.vercel.app'
     }
   ],
   en: [
@@ -190,6 +216,32 @@ export const PROJECTS_DATA: Record<Language, ProjectEntry[]> = {
       ],
       repoUrl: 'https://github.com/Zauk99/iOS15_iPod',
       demoUrl: ''
+    },
+    {
+      id: '#004',
+      name: 'Kova (Offline-First Music PWA)',
+      categoryType: 'NEXT.JS / TYPESCRIPT / ZUSTAND / INDEXEDDB',
+      problem:
+        'Deliver a smooth, multiplatform local music playback experience installable on mobile and desktop devices with 100% offline autonomy, overcoming strict memory management and background audio constraints in modern browsers such as WebKit / iOS Safari.',
+      solution:
+        'Engineered a cross-platform Progressive Web App (PWA) using Next.js (App Router), TypeScript, and Tailwind CSS. Built an external HTMLAudioElement singleton with strict ObjectURL cleanup, IndexedDB local track and artwork storage without blobs in Zustand, a dual-queue playback engine, MediaSession API lock-screen controls, native 60 FPS touch gestures, and portable JSON backups.',
+      stack: [
+        'Next.js',
+        'TypeScript',
+        'Tailwind CSS',
+        'Zustand',
+        'IndexedDB',
+        'Service Worker',
+        'MediaSession API'
+      ],
+      resultText:
+        '100% offline cross-platform PWA featuring lock-screen controls, 60 FPS gestures, and JSON backup deployed on Vercel.',
+      stats: [
+        { label: 'OFFLINE AUTONOMY & STORAGE', value: '100% Local (IndexedDB + SW)', percentage: 100 },
+        { label: 'MOBILE PERFORMANCE & UX', value: '60 FPS Gestures + MediaSession API', percentage: 96 }
+      ],
+      repoUrl: 'https://github.com/Zauk99/kova-player',
+      demoUrl: 'https://kovaplayer.vercel.app'
     }
   ]
 };
@@ -236,7 +288,7 @@ export const PORTFOLIO_COPY = {
       headline: 'Software que resuelve cuellos de botella reales en operativa, seguridad y gestión.',
       dialogueText:
         'Para reclutadores y clientes: combino una base sólida de backend y bases de datos (Java, Python, PostgreSQL, Docker) con desarrollo web y automatización directa de negocio (JavaScript, Google Apps Script).',
-      ctaPrimary: 'Explorar Proyectos (#001-#003)',
+      ctaPrimary: 'Explorar Proyectos (#001-#004)',
       ctaSecondary: 'Ir a Contacto / Guardar Partida'
     },
     projectsSection: {
@@ -396,7 +448,7 @@ export const PORTFOLIO_COPY = {
       headline: 'Software that solves real bottlenecks in operations, security, and internal management.',
       dialogueText:
         'For recruiters and clients: I combine a solid backend and database foundation (Java, Python, PostgreSQL, Docker) with web development and business workflow automation (JavaScript, Google Apps Script).',
-      ctaPrimary: 'Explore Projects (#001-#003)',
+      ctaPrimary: 'Explore Projects (#001-#004)',
       ctaSecondary: 'Go to Contact / Save Game'
     },
     projectsSection: {
