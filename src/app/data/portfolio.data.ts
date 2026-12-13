@@ -266,9 +266,6 @@ export const PORTFOLIO_COPY = {
       name: 'Pablo Herrera Domínguez',
       role: 'Desarrollador Full Stack & Automatización de Procesos',
       valueProposition:
-        'Desarrollo aplicaciones web y herramientas internas que automatizan procesos operativos, refuerzan el control de accesos y eliminan tareas manuales en empresas.',
-      differentiatorTitle: 'Mi Diferenciador (Titulado DAW · Cursando DAM)',
-      differentiatorText:
         'Titulado en Desarrollo de Aplicaciones Web (DAW) y cursando actualmente Desarrollo de Aplicaciones Multiplataforma (DAM), con experiencia real transformando reglas de negocio (control horario, bloqueos de seguridad en bajas/vacaciones y gestión de flotas) en software funcional.',
       availabilityTitle: 'Objetivo y Modalidad',
       availabilitySpain: 'España: Presencial · Híbrido · Teletrabajo',
@@ -276,12 +273,6 @@ export const PORTFOLIO_COPY = {
       downloadCv: '📄 Descargar CV (PDF)',
       contactTitle: 'Conexión Directa',
       pendingConfigHint: 'Pendiente de editar en src/app/data/portfolio.data.ts'
-    },
-    nav: {
-      projects: '01. POKÉDEX (PROYECTOS)',
-      party: '02. EQUIPO (STACK)',
-      league: '03. LIGA (EXPERIENCIA)',
-      save: '04. GUARDAR (CONTACTO)'
     },
     hero: {
       encounterTag: '¡UN DESARROLLADOR ORIENTADO A IMPACTO APARECIÓ!',
@@ -426,9 +417,6 @@ export const PORTFOLIO_COPY = {
       name: 'Pablo Herrera Domínguez',
       role: 'Full Stack Developer & Process Automation',
       valueProposition:
-        'I build web applications and internal business tools that automate workflows, enforce security access controls, and eliminate manual tasks.',
-      differentiatorTitle: 'My Differentiator (DAW Graduate · Pursuing DAM)',
-      differentiatorText:
         'Graduated in Web Application Development (DAW) and currently pursuing Multiplatform Application Development (DAM), with real company experience turning business rules (shift limits, leave security locks, and fleet tracking) into working software.',
       availabilityTitle: 'Target & Work Mode',
       availabilitySpain: 'Spain: On-site · Hybrid · Remote',
@@ -436,12 +424,6 @@ export const PORTFOLIO_COPY = {
       downloadCv: '📄 Download CV (PDF)',
       contactTitle: 'Direct Connection',
       pendingConfigHint: 'Pending setup in src/app/data/portfolio.data.ts'
-    },
-    nav: {
-      projects: '01. POKÉDEX (PROJECTS)',
-      party: '02. PARTY (STACK)',
-      league: '03. LEAGUE (EXPERIENCE)',
-      save: '04. SAVE GAME (CONTACT)'
     },
     hero: {
       encounterTag: 'AN IMPACT-DRIVEN DEVELOPER APPEARED!',
